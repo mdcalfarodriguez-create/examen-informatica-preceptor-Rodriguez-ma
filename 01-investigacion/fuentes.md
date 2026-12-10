@@ -119,7 +119,7 @@ El orden de los plazos es una propuesta mía. En el segundo punto conviene que e
 
 ### Comunicación a las familias
 
-Podés compartir con las familias un resumen general del curso y no datos individuales. Por ejemplo: "En una encuesta anónima, 4 de cada 10 estudiantes dijeron que lo que más les cuesta es organizarse con tantas materias. Por eso vamos a ofrecer un taller y tutorías entre pares". Eso explica el porqué de las acciones sin exponer a nadie. Para las 3 familias con ausencias, el contacto debe ser personal, positivo y con propuestas concretas. [buenosaires.gob](https://buenosaires.gob.ar/sites/default/files/2025-10/PAT_Seguimiento_de_inasistencias.pdf)
+Podés compartir con las familias un resumen general del curso y no datos individuales. Por ejemplo: "En una encuesta anónima, 4 de cada 10 estudiantes dijeron que lo que más les cuesta es organizarse con tantas materias. Por eso vamos a ofrecer un taller y tutorías entre pares". Eso explica el porqué de las acciones sin exponer a nadie. Para las 3 familias con ausencias, el contacto debe ser personal, positivo y con propuestas concretas. 
 
 <img width="1350" height="675" alt="image" src="https://github.com/user-attachments/assets/f6a1dc62-a710-458a-969d-376dac880e7f" />
 
