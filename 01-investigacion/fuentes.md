@@ -96,7 +96,32 @@ Acogida inicial: las propuestas de recibimiento de 1.º año parten de la histor
 
 Articulación entre niveles: trabajar con la primaria el pasaje, no solo el ingreso, y sostener la continuidad de los aprendizajes.
 
-Una limitación: las listas de señales de Chile, UNESCO y CAF no se calibraron para Misiones. Conviene contrastarlas con los datos de tu escuela.
+Una limitación: las listas de señales de Chile, UNESCO y CAF no se calibraron para Misiones. Conviene contrastarlas con los datos de tu escuela. 
+## Hallazgo 2: qué muestra la encuesta
+El gráfico de la Pregunta 2 es el que mejor explica el curso. La mayor dificultad de 1.º año B es organizarse con tantas materias: 13 de 32 estudiantes (41%).
+
+### Interpretación
+
+- **Organización del estudio:** es la dificultad principal y casi duplica a la segunda (entender las clases, 7 estudiantes o 22%). Coincide con lo que describen las fuentes sobre el cambio de la primaria a la secundaria, que exige más autonomía y hábitos de estudio . Es un problema que la preceptoría puede abordar con un taller.
+- **Integración social:** 6 estudiantes (19%) dicen que les cuesta hacer amigos e integrarse. Sumados a quienes tienen problemas de traslado u horario (4, 13%), son 10 estudiantes (31%) con dificultades que no son académicas.
+- **Bienestar:** 10 estudiantes (31%) se sienten regular o mal (7 y 3). Combinado con las 3 personas con 8 o más ausencias consecutivas, ese grupo es el que conviene seguir de cerca. La encuesta es anónima, así que no se puede saber si son las mismas personas.
+- **A quién recurren:** 14 estudiantes (44%) acuden a sus compañeros y 8 (25%) al preceptor. En cambio, 5 (16%) no recurren a nadie. Esto respalda la idea de las tutorías entre pares, porque los compañeros ya son el primer apoyo . También muestra que hay un grupo sin ningún adulto ni par de referencia.
+- **Ausentismo:** 3 de 32 (9%) acumulan 8 o más faltas consecutivas en el último mes. Es un grupo chico, pero está en el nivel más alto de alerta y necesita contacto con la familia ya.
+
+### Ajuste para la recomendación final
+
+ Acción | Responsable | Plazo |
+ 1. Contactar a las familias de los 3 estudiantes con 8 o más faltas, con una entrevista y un plan de reincorporación | Preceptor, con el equipo directivo | Esta semana o la próxima |
+| 2. Taller de organización del estudio (agenda semanal, horarios y entrega de tareas) y tutorías entre pares con estudiantes de años superiores | Preceptoría y docentes tutores | Desde el inicio del ciclo lectivo, durante el primer trimestre |
+| 3. Seguimiento de los 10 estudiantes que se sienten regular o mal, y de los 5 que no recurren a nadie, con una conversación individual | Preceptor y equipo de orientación | Mensual |
+
+El orden de los plazos es una propuesta mía. En el segundo punto conviene que el taller responda a lo que marca la encuesta, y no a un contenido genérico.
+
+### Comunicación a las familias
+
+Podés compartir con las familias un resumen general del curso y no datos individuales. Por ejemplo: "En una encuesta anónima, 4 de cada 10 estudiantes dijeron que lo que más les cuesta es organizarse con tantas materias. Por eso vamos a ofrecer un taller y tutorías entre pares". Eso explica el porqué de las acciones sin exponer a nadie. Para las 3 familias con ausencias, el contacto debe ser personal, positivo y con propuestas concretas. [buenosaires.gob](https://buenosaires.gob.ar/sites/default/files/2025-10/PAT_Seguimiento_de_inasistencias.pdf)
+
+Un detalle sobre los datos: los porcentajes están redondeados, como indica la consigna. En la Pregunta 1 suman 100% y en la Pregunta 2 suman 101%.
 
 ## Búsqueda 3
 - **Pregunta que hice:** Estrategias de acompañamiento: tutorías entre pares, talleres de organización del estudio y comunicación con las familias.
